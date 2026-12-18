@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+output/*
+!output/.gitkeep
+logs/*
+!logs/.gitkeep
+bin/
+obj/

@@ -1,0 +1,2 @@
+# Optional official upstream, moving branch. Check the installed release before use.
+openstaadpy @ https://github.com/BentleySystems/openstaadpy/archive/refs/heads/main.zip

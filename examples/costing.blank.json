@@ -1,0 +1,16 @@
+{
+  "measurements": {
+    "Excavation": [],
+    "PCC": [],
+    "RCC": [],
+    "Reinforcement": [],
+    "Formwork": [],
+    "Masonry": [],
+    "Plaster": [],
+    "Waterproofing": [],
+    "Painting": [],
+    "Plumbing": [],
+    "Electrical": []
+  },
+  "rates": {}
+}

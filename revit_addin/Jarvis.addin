@@ -1,0 +1,10 @@
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>JARVIS | Import concept</Text>
+    <Assembly>C:\Jarvis\Jarvis.dll</Assembly>
+    <AddInId>9048A42A-7840-4F39-A52A-E04223F3C7D6</AddInId>
+    <FullClassName>Jarvis.Import</FullClassName>
+    <VendorId>JRVS</VendorId>
+    <VendorDescription>JARVIS local concept importer</VendorDescription>
+  </AddIn>
+</RevitAddIns>
